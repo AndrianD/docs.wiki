@@ -35,6 +35,8 @@ After deploying the project with Docker:
 - Go to the url `https://api.kara.local/` and install the project as a new wordpress project. (you will do it once, don't worry!)
 - Next, go to your admin dashboard and import the file located in `api/backup/karaback.WordPress.2020-07-13.xml` or `api/backup/dbwp.sql` according to your needs.
 
+![import](https://images2.imgbox.com/c3/c5/18kIlIaS_o.jpg)
+
 **Follow <u>[this link](https://wordpress.org/support/article/importing-content/#wordpress)</u>** for explanation.
 
 > Production website: You should copy those backups file and replace the domain inside the file (actually `https://api.kara.local`) to your DOMAIN_NAME to update links.
