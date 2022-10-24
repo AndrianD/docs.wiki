@@ -20,4 +20,4 @@ volumes:
 
 ***
 
-> After installing some dependencies, you must **RESTART** the container to make changes take effect.
+> ☢️ After installing some dependencies, you must **RESTART** the container to make changes take effect.
