@@ -1,6 +1,6 @@
 # Front
 
-The frontend project is nuder Nuxt-v2 
+The frontend project is under Nuxt-v2 
 
 ## Common issues
 Often, developers get hurry when it comes to update the dependencies in project. The `node_modules`folder not sync between host and docker!!
