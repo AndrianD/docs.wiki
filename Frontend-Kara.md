@@ -17,3 +17,7 @@ For that reason, you must update your package <u>inside</u> the container.
 volumes:
   - app/node_modules
 ```
+
+***
+
+> After installing some dependencies, you must **RESTART** the container to make changes take effect.
