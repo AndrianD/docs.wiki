@@ -15,6 +15,7 @@ This is one of my first bolg. I decide to make it an headless website.
 127.0.0.1 api.kara.local
 127.0.0.1 front.kara.local
 127.0.0.1 pma.kara.local
+127.0.0.1 traefik.kara.local
 ```
 
 Now run: 
