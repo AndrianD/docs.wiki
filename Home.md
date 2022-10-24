@@ -1,5 +1,5 @@
 # Kara Project
-This is one of my first bolg. I decide to make it an headless website.
+This is one of my first blog. I decide to make it an headless website.
 
 # System requirements
 - Docker
