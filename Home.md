@@ -33,7 +33,7 @@ The project is made under wordpress so feel free to make changes in the back fol
 ## Tweaks
 After deploying the project with Docker:
 - Go to the url `https://api.kara.local/` and install the project as a new wordpress project. (you will do it once, don't worry!)
-- Next, go to your admin dashboard and import the file located in `api/backup/karaback.WordPress.2020-07-13.xml` or `api/backup/dbwp.sql` according to your needs.
+- Next, go to your admin dashboard and import the file located in `api/backup/karaback.WordPress.2020-07-13.xml` according to your needs.
 
 ![import](https://images2.imgbox.com/c3/c5/18kIlIaS_o.jpg)
 
